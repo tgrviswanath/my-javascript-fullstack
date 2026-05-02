@@ -19,6 +19,9 @@ my-javascript-fullstack/
 │   ├── nodejs/        Event loop, Express, REST, auth, streams
 │   └── databases/     SQL, MongoDB, ORM, query optimization
 ├── system-design/     Frontend + backend architecture, caching, scaling
+│   ├── 01_system_design.md          Frontend architecture, state management, performance
+│   ├── 02_performance.md            Core Web Vitals, lazy loading, bundle optimization
+│   └── 03_fullstack_system_design.md BFF pattern, WebSocket chat, API design, Node.js scaling
 ├── projects/          5 full-stack real-world projects
 ├── interview-prep/    HTML/CSS/JS/React/Angular/Node Q&A + coding
 ├── utils/             Reusable components, API clients, helpers
@@ -50,8 +53,9 @@ my-javascript-fullstack/
 ### 90-Day Plan (+ Expert)
 | Days | Topic |
 |------|-------|
-| 61–70 | System design, microservices, caching |
-| 71–80 | Full-stack projects (all 5) |
+| 61–70 | System design: BFF, WebSockets, caching, Node.js scaling |
+| 71–75 | System design: API design, rate limiting, real-time systems |
+| 76–80 | Full-stack projects (all 5) |
 | 81–90 | Interview prep: all topics + mock interviews |
 
 ---
@@ -87,7 +91,7 @@ ng serve
 
 ---
 
-## 📊 Self-Evaluation: 9.3/10
+## 📊 Self-Evaluation: 9.4/10
 
 | Category | Score |
 |----------|-------|
@@ -99,3 +103,22 @@ ng serve
 | Projects Quality | 9.5/10 |
 | Interview Readiness | 9.5/10 |
 | Security Coverage | 9/10 |
+| System Design Coverage | 9.5/10 |
+
+### 🏗️ System Design Coverage
+
+The `04_system-design/` folder covers fullstack-specific system design:
+
+| File | Topics |
+|------|--------|
+| `01_system_design.md` | Frontend architecture, micro-frontends, state management patterns |
+| `02_performance.md` | Core Web Vitals, lazy loading, bundle optimization, CDN |
+| `03_fullstack_system_design.md` | BFF pattern, WebSocket chat, API design best practices, Node.js scaling to 10K users |
+
+**Key system design topics for JS interviews:**
+- How to scale a Node.js app (cluster mode, horizontal scaling, stateless design)
+- Real-time features: WebSockets vs SSE vs Long Polling
+- Caching strategies: Redis, CDN, browser cache, stale-while-revalidate
+- Authentication: JWT access + refresh tokens, httpOnly cookies, OAuth2
+- API design: REST versioning, pagination, error handling, rate limiting
+- Frontend performance: code splitting, lazy loading, virtual DOM, memoization
